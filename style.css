@@ -1,0 +1,81 @@
+
+body { font-family: 'Arial', sans-serif; background-color: #f4f7f6; color: #333; line-height: 1.6; padding: 20px; }
+.header { background-color: #007bff; color: white; padding: 15px; border-radius: 8px; margin-bottom: 20px; text-align: center; }
+.header h1 { margin: 0 0 5px 0; }
+.header p { margin: 0; font-size: 1.1em; }
+.section { background: white; padding: 25px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); }
+h2 { border-bottom: 2px solid #007bff; padding-bottom: 10px; color: #007bff; }
+.question-item { margin-bottom: 25px; padding: 15px; border: 1px solid #ddd; border-radius: 6px; }
+.question-text { font-weight: bold; margin-bottom: 10px; }
+.options label { display: block; margin-bottom: 8px; cursor: pointer; padding: 5px; border-radius: 3px; transition: background-color 0.2s; }
+.options label:hover { background-color: #e9ecef; }
+input[type="radio"] { margin-right: 10px; }
+button#submitBtn { display: block; width: 100%; padding: 15px; background-color: #28a745; color: white; border: none; border-radius: 8px; font-size: 1.2em; cursor: pointer; transition: background-color 0.3s; margin-top: 30px; }
+button#submitBtn:hover { background-color: #1e7e34; }
+#results { margin-top: 30px; padding: 20px; background-color: #fff3cd; color: #856404; border: 1px solid #ffeeba; border-radius: 8px; font-size: 1.3em; text-align: center; display: none; }
+.reading-passage { background-color: #f8f9fa; border-left: 5px solid #007bff; padding: 15px; margin-bottom: 20px; font-style: italic; }
+.modal {
+    display: none; /* Анх модал нууцлагдсан байна */
+    position: fixed; 
+    z-index: 1000; /* Бусад бүх зүйлийн дээгүүр байрлуулна */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4); /* Дэлгэцийг бүдгэрүүлнэ */
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 10% auto; /* Дэлгэцийн дунд байрлуулна */
+    padding: 30px;
+    border: 1px solid #888;
+    width: 80%; /* Модалын өргөн */
+    max-width: 600px; /* Хамгийн их өргөн */
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    animation-name: animatetop;
+    animation-duration: 0.4s
+}
+
+/* Модал цонх дээшээ гарч ирэх анимац */
+@keyframes animatetop {
+    from {top: -300px; opacity: 0}
+    to {top: 10%; opacity: 1}
+}
+
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Үр дүнгийн текстийн доторх загварууд */
+#modalResultsContent h2 {
+    color: #007bff;
+    text-align: center;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+}
+#modalResultsContent p {
+    font-size: 1.1em;
+    margin: 10px 0;
+}
+#modalResultsContent hr {
+    border-top: 1px solid #eee;
+}
+#modalResultsContent h3 {
+    text-align: center;
+    color: #28a745;
+    font-size: 1.5em;
+    margin-top: 15px;
+}

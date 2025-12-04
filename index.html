@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <title>Шалгалтын Хуудас - Нэр Овог</title>
+    <style>
+        /* Энгийн загвар */
+        body { font-family: Arial, sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background-color: #f4f4f4; }
+        .container { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); width: 300px; }
+        h2 { text-align: center; color: #333; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input[type="text"] { width: 100%; padding: 10px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { width: 100%; padding: 10px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+        #message { margin-top: 15px; text-align: center; color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Шалгалт Эхлүүлэх</h2>
+    <form id="userInfoForm">
+        <label for="lastName">Овог:</label>
+        <input type="text" id="lastName" required>
+
+        <label for="firstName">Нэр:</label>
+        <input type="text" id="firstName" required>
+
+        <button type="submit">Мэдээллийг Хадгалах & Шалгалт Эхлэх</button>
+    </form>
+
+    <p id="message"></p>
+    
+</div>
+
+<script src="./app.js">
+   
+</script>
+
+</body>
+</html>

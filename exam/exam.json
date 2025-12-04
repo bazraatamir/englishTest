@@ -1,0 +1,685 @@
+{
+  "test_name": "English Placement Test",
+  "level": "B2–C1",
+  "sections": [
+    {
+      "section_name": "Grammar",
+      "number_of_questions": 35,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Neither of the answers ___ correct.",
+          "options": {
+            "a": "are",
+            "b": "were",
+            "c": "is",
+            "d": "be"
+          },
+          "correct_answer": "c"
+        },
+        {
+          "id": 2,
+          "question": "If he had known, he ___ earlier.",
+          "options": {
+            "a": "will come",
+            "b": "would have come",
+            "c": "came",
+            "d": "comes"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 3,
+          "question": "She suggested that he ___ the report again.",
+          "options": {
+            "a": "reads",
+            "b": "read",
+            "c": "to read",
+            "d": "reading"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 4,
+          "question": "Hardly ___ the bus when it started to rain.",
+          "options": {
+            "a": "had he left",
+            "b": "he had left",
+            "c": "has he left",
+            "d": "he has left"
+          },
+          "correct_answer": "a"
+        },
+        {
+          "id": 5,
+          "question": "I wish I ___ more time to study.",
+          "options": {
+            "a": "have",
+            "b": "had",
+            "c": "would have",
+            "d": "will have"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 6,
+          "question": "By the time you arrive, we ___ dinner.",
+          "options": {
+            "a": "will finish",
+            "b": "finished",
+            "c": "will have finished",
+            "d": "finish"
+          },
+          "correct_answer": "c"
+        },
+        {
+          "id": 7,
+          "question": "It’s important that every student ___ prepared.",
+          "options": {
+            "a": "is",
+            "b": "be",
+            "c": "are",
+            "d": "being"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 8,
+          "question": "He acted as though he ___ everything.",
+          "options": {
+            "a": "knows",
+            "b": "knew",
+            "c": "has known",
+            "d": "will know"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 9,
+          "question": "Not only ___ late, but he also forgot his homework.",
+          "options": {
+            "a": "he arrived",
+            "b": "arrived he",
+            "c": "did he arrive",
+            "d": "does he arrive"
+          },
+          "correct_answer": "c"
+        },
+        {
+          "id": 10,
+          "question": "She would rather you ___ smoking.",
+          "options": {
+            "a": "stop",
+            "b": "stopped",
+            "c": "stopping",
+            "d": "stops"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 11,
+          "question": "I’m used to ___ up early.",
+          "options": {
+            "a": "get",
+            "b": "getting",
+            "c": "got",
+            "d": "to getting"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 12,
+          "question": "If I ___ you, I’d take the job.",
+          "options": {
+            "a": "was",
+            "b": "were",
+            "c": "am",
+            "d": "be"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 13,
+          "question": "He promised ___ me later.",
+          "options": {
+            "a": "calls",
+            "b": "to call",
+            "c": "calling",
+            "d": "call"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 14,
+          "question": "The more you practice, the ___ you get.",
+          "options": {
+            "a": "better",
+            "b": "good",
+            "c": "best",
+            "d": "well"
+          },
+          "correct_answer": "a"
+        },
+        {
+          "id": 15,
+          "question": "She didn’t let me ___.",
+          "options": {
+            "a": "leaving",
+            "b": "to leave",
+            "c": "leave",
+            "d": "left"
+          },
+          "correct_answer": "c"
+        },
+        {
+          "id": 16,
+          "question": "They demanded that he ___ immediately.",
+          "options": {
+            "a": "resigned",
+            "b": "resign",
+            "c": "resigns",
+            "d": "to resign"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 17,
+          "question": "He’s the man ___ helped me.",
+          "options": {
+            "a": "which",
+            "b": "who",
+            "c": "whom",
+            "d": "whose"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 18,
+          "question": "I prefer tea ___ coffee.",
+          "options": {
+            "a": "than",
+            "b": "over",
+            "c": "to",
+            "d": "for"
+          },
+          "correct_answer": "c"
+        },
+        {
+          "id": 19,
+          "question": "He apologized ___ late.",
+          "options": {
+            "a": "for be",
+            "b": "to be",
+            "c": "for being",
+            "d": "about being"
+          },
+          "correct_answer": "c"
+        },
+        {
+          "id": 20,
+          "question": "This building needs ___.",
+          "options": {
+            "a": "repair",
+            "b": "repairing",
+            "c": "to repairing",
+            "d": "repaired"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 21,
+          "question": "She’s looking forward to ___.",
+          "options": {
+            "a": "meet",
+            "b": "meets",
+            "c": "meeting",
+            "d": "met"
+          },
+          "correct_answer": "c"
+        },
+        {
+          "id": 22,
+          "question": "If only he ___ earlier.",
+          "options": {
+            "a": "arrived",
+            "b": "arrives",
+            "c": "had arrived",
+            "d": "would arrive"
+          },
+          "correct_answer": "c"
+        },
+        {
+          "id": 23,
+          "question": "It’s high time you ___ to bed.",
+          "options": {
+            "a": "go",
+            "b": "went",
+            "c": "gone",
+            "d": "going"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 24,
+          "question": "The book, ___ I bought yesterday, is great.",
+          "options": {
+            "a": "that",
+            "b": "who",
+            "c": "whose",
+            "d": "which"
+          },
+          "correct_answer": "d"
+        },
+        {
+          "id": 25,
+          "question": "We had our house ___.",
+          "options": {
+            "a": "paint",
+            "b": "painted",
+            "c": "painting",
+            "d": "to paint"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 26,
+          "question": "He denied ___ the money.",
+          "options": {
+            "a": "steal",
+            "b": "stole",
+            "c": "stealing",
+            "d": "to steal"
+          },
+          "correct_answer": "c"
+        },
+        {
+          "id": 27,
+          "question": "She can’t help ___ nervous.",
+          "options": {
+            "a": "feeling",
+            "b": "feel",
+            "c": "to feel",
+            "d": "felt"
+          },
+          "correct_answer": "a"
+        },
+        {
+          "id": 28,
+          "question": "I’d prefer ___ at home tonight.",
+          "options": {
+            "a": "stay",
+            "b": "to stay",
+            "c": "staying",
+            "d": "stayed"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 29,
+          "question": "He used to ___ in Japan.",
+          "options": {
+            "a": "live",
+            "b": "living",
+            "c": "lived",
+            "d": "lives"
+          },
+          "correct_answer": "a"
+        },
+        {
+          "id": 30,
+          "question": "I don’t know where ___.",
+          "options": {
+            "a": "is he",
+            "b": "he is",
+            "c": "was he",
+            "d": "he was"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 31,
+          "question": "Few students ___ the test.",
+          "options": {
+            "a": "pass",
+            "b": "passed",
+            "c": "have passed",
+            "d": "passes"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 32,
+          "question": "I will call you as soon as he ___.",
+          "options": {
+            "a": "arrives",
+            "b": "arrived",
+            "c": "will arrive",
+            "d": "arriving"
+          },
+          "correct_answer": "a"
+        },
+        {
+          "id": 33,
+          "question": "She has difficulty ___.",
+          "options": {
+            "a": "to speak",
+            "b": "speak",
+            "c": "speaking",
+            "d": "spoke"
+          },
+          "correct_answer": "c"
+        },
+        {
+          "id": 34,
+          "question": "Rarely ___ such chaos.",
+          "options": {
+            "a": "I see",
+            "b": "do I see",
+            "c": "I saw",
+            "d": "did I see"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 35,
+          "question": "He asked me where I ___ from.",
+          "options": {
+            "a": "am",
+            "b": "was",
+            "c": "were",
+            "d": "be"
+          },
+          "correct_answer": "b"
+        }
+      ]
+    },
+    {
+      "section_name": "Vocabulary",
+      "number_of_questions": 15,
+      "questions": [
+        {
+          "id": 36,
+          "question": "'Meticulous' means:",
+          "options": {
+            "a": "lazy",
+            "b": "very careful",
+            "c": "angry",
+            "d": "boring"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 37,
+          "question": "'Scarce' means:",
+          "options": {
+            "a": "rare",
+            "b": "expensive",
+            "c": "cheap",
+            "d": "broken"
+          },
+          "correct_answer": "a"
+        },
+        {
+          "id": 38,
+          "question": "'To hinder' means:",
+          "options": {
+            "a": "help",
+            "b": "block",
+            "c": "clean",
+            "d": "forget"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 39,
+          "question": "'Feasible' means:",
+          "options": {
+            "a": "possible",
+            "b": "dangerous",
+            "c": "beautiful",
+            "d": "unfair"
+          },
+          "correct_answer": "a"
+        },
+        {
+          "id": 40,
+          "question": "'Adjacent' means:",
+          "options": {
+            "a": "opposite",
+            "b": "next to",
+            "c": "far from",
+            "d": "inside"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 41,
+          "question": "'Emerge' means:",
+          "options": {
+            "a": "disappear",
+            "b": "appear",
+            "c": "laugh",
+            "d": "stay quiet"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 42,
+          "question": "'Convey' means:",
+          "options": {
+            "a": "express",
+            "b": "hide",
+            "c": "destroy",
+            "d": "steal"
+          },
+          "correct_answer": "a"
+        },
+        {
+          "id": 43,
+          "question": "'Ambiguous' means:",
+          "options": {
+            "a": "clear",
+            "b": "confusing",
+            "c": "funny",
+            "d": "old"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 44,
+          "question": "'Deteriorate' means:",
+          "options": {
+            "a": "improve",
+            "b": "get worse",
+            "c": "grow",
+            "d": "shine"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 45,
+          "question": "'Comprehensive' means:",
+          "options": {
+            "a": "basic",
+            "b": "complete",
+            "c": "fast",
+            "d": "expensive"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 46,
+          "question": "'Reluctant' means:",
+          "options": {
+            "a": "willing",
+            "b": "unwilling",
+            "c": "angry",
+            "d": "powerful"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 47,
+          "question": "'Subsequent' means:",
+          "options": {
+            "a": "before",
+            "b": "after",
+            "c": "above",
+            "d": "inside"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 48,
+          "question": "'Viable' means:",
+          "options": {
+            "a": "impossible",
+            "b": "strange",
+            "c": "workable",
+            "d": "beautiful"
+          },
+          "correct_answer": "c"
+        },
+        {
+          "id": 49,
+          "question": "'Inevitable' means:",
+          "options": {
+            "a": "unavoidable",
+            "b": "optional",
+            "c": "dangerous",
+            "d": "slow"
+          },
+          "correct_answer": "a"
+        },
+        {
+          "id": 50,
+          "question": "'Elaborate' means:",
+          "options": {
+            "a": "simple",
+            "b": "detailed",
+            "c": "fake",
+            "d": "hidden"
+          },
+          "correct_answer": "b"
+        }
+      ]
+    },
+    {
+      "section_name": "Reading",
+      "number_of_questions": 10,
+      "reading_passage": "Innovation has always been a driving force behind human progress. In recent years, technology has reshaped the way we communicate, work, and learn. Digital platforms now allow people from different countries to collaborate in real time, sharing ideas instantly. This has created new opportunities, but also new challenges. While the internet gives us access to unlimited information, it also makes it difficult to identify reliable sources. Many people struggle to separate facts from opinions, especially on social media. As a result, digital literacy has become an important skill. Students and workers alike must learn to evaluate online content, think critically, and verify information before sharing it. Another challenge is the increasing pressure to stay constantly connected. Notifications, messages, and updates can be overwhelming, affecting mental health and reducing productivity. Experts suggest setting boundaries, such as limiting screen time or turning off unnecessary alerts. Despite these issues, technology remains a powerful tool for growth. When used responsibly, it can improve education, strengthen communities, and promote creativity.",
+      "questions": [
+        {
+          "id": 51,
+          "question": "What has reshaped how we communicate?",
+          "options": {
+            "a": "travel",
+            "b": "technology",
+            "c": "books",
+            "d": "politics"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 52,
+          "question": "What challenge do people face online?",
+          "options": {
+            "a": "slow internet",
+            "b": "finding reliable information",
+            "c": "too many books",
+            "d": "no websites"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 53,
+          "question": "What skill is important today?",
+          "options": {
+            "a": "cooking",
+            "b": "dancing",
+            "c": "digital literacy",
+            "d": "painting"
+          },
+          "correct_answer": "c"
+        },
+        {
+          "id": 54,
+          "question": "Why is it hard to identify facts?",
+          "options": {
+            "a": "social media mixes opinions",
+            "b": "no one uses internet",
+            "c": "books are gone",
+            "d": "TV stopped"
+          },
+          "correct_answer": "a"
+        },
+        {
+          "id": 55,
+          "question": "What can overwhelm people?",
+          "options": {
+            "a": "sunshine",
+            "b": "constant notifications",
+            "c": "food ads",
+            "d": "exercise"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 56,
+          "question": "What do experts suggest?",
+          "options": {
+            "a": "ignoring internet forever",
+            "b": "setting boundaries",
+            "c": "buying new phones",
+            "d": "deleting apps"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 57,
+          "question": "What does technology help improve?",
+          "options": {
+            "a": "education",
+            "b": "weather",
+            "c": "cooking",
+            "d": "sleep"
+          },
+          "correct_answer": "a"
+        },
+        {
+          "id": 58,
+          "question": "The text says workers must:",
+          "options": {
+            "a": "avoid computers",
+            "b": "verify information",
+            "c": "stop reading",
+            "d": "move abroad"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 59,
+          "question": "What reduces productivity?",
+          "options": {
+            "a": "long walks",
+            "b": "too many updates",
+            "c": "music",
+            "d": "drinking water"
+          },
+          "correct_answer": "b"
+        },
+        {
+          "id": 60,
+          "question": "When used responsibly, technology can:",
+          "options": {
+            "a": "destroy society",
+            "b": "weaken communities",
+            "c": "promote creativity",
+            "d": "remove jobs"
+          },
+          "correct_answer": "c"
+        }
+      ]
+    }
+  ]
+}
